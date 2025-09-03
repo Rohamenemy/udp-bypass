@@ -17,11 +17,11 @@ This tool is designed for legal testing and private/test networks only. Using it
 
 📌 How to run from CMD:
 ```
-python udp_sender.py <target_ip> <target_port> <threads> <maxpps> <duration> <packet_type>
+python bypass.py <target_ip> <target_port> <threads> <maxpps> <duration> <packet_type>
 ```
 
 Example:
 ```
-python udp_sender.py 127.0.0.1 30120 10 -1 15 fivem
+python bypass.py 127.0.0.1 30120 10 -1 15 fivem
 ```
 ✅ This command sends fivem packets to IP 127.0.0.1 on port 30120 with 10 threads, unlimited PPS, for 15 seconds.
